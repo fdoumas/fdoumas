@@ -7,3 +7,6 @@ Stress test → test au-delà de la charge normale.
 Performance run → assez utilisé pour désigner une exécution particulière de mesure de performance.
 Benchmark run → un tir/exécution de benchmark.
 Test campaign ou performance testing campaign → pour une série de tirs.
+
+Sources :
+https://roadmap.sh/prompt-engineering
