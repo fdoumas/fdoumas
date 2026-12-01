@@ -1,0 +1,9 @@
+TIR DE PERFORMANCE
+
+Performance test → terme générique le plus courant.
+Performance benchmark → si l'objectif est de mesurer et comparer des performances.
+Load test → test de charge.
+Stress test → test au-delà de la charge normale.
+Performance run → assez utilisé pour désigner une exécution particulière de mesure de performance.
+Benchmark run → un tir/exécution de benchmark.
+Test campaign ou performance testing campaign → pour une série de tirs.
